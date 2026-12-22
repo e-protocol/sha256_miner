@@ -1,0 +1,17 @@
+{
+    "cpu_miners": 1,
+    "difficulty": 8,
+    "en2_end": "FFFFFFFF",
+    "en2_start": "0005a544",
+    "gpu_load": 40,
+    "gpu_threads": 256,
+    "password": "x",
+    "port": 3333,
+    "server": "solo.ckpool.org",
+    "vendors": [
+        "AMD",
+        "Advanced Micro Devices",
+        "Mesa"
+    ],
+    "wallet": "xxxx"
+}
